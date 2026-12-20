@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+.venv/
+__pycache__/
+data/
+*.pyc
+.DS_Store
+# your own API keys never leave your computer
+settings.json
+secrets.json
+.env
